@@ -10,13 +10,13 @@
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python · TypeScript · JavaScript · Java · SQL
-**Backend:** FastAPI · Flask · Node.js · SQLAlchemy · REST APIs · RBAC & auth
-**Frontend:** React · Next.js · Vite · Tailwind CSS · shadcn/ui
-**Data:** SQL Server · PostgreSQL (Supabase) · MongoDB
-**Computer vision:** OpenCV · YOLOv8 · InsightFace (SCRFD / ArcFace)
-**Networking & infra:** SSH automation (Paramiko) · SNMP · Nmap · Redfish · Gunicorn · Windows deployment
-**Testing:** Pytest · Vitest
+- **Languages:** Python · TypeScript · JavaScript · Java · SQL
+- **Backend:** FastAPI · Flask · Node.js · SQLAlchemy · REST APIs · RBAC & auth
+- **Frontend:** React · Next.js · Vite · Tailwind CSS · shadcn/ui
+- **Data:** SQL Server · PostgreSQL (Supabase) · MongoDB
+- **Computer vision:** OpenCV · YOLOv8 · InsightFace (SCRFD / ArcFace)
+- **Networking & infra:** SSH automation (Paramiko) · SNMP · Nmap · Redfish · Gunicorn · Windows deployment
+- **Testing:** Pytest · Vitest
 
 ---
 
