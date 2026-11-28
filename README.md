@@ -59,10 +59,3 @@ Production marketing site with dynamic service and career pages, Zod-validated l
 - **Strong fundamentals:** regular DSA practice on NeetCode ([solutions](https://github.com/mrzohaibahmed/neetcode-submissions))
 
 🎯 **Looking for:** a Software Engineer role (full-stack or backend) where I can ship real products with a strong team. Let's talk!
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mrzohaibahmed&show_icons=true&hide_border=true" height="150" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrzohaibahmed&layout=compact&hide_border=true" height="150" alt="Top languages" />
-</p>
