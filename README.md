@@ -1,6 +1,6 @@
 # Hi, I'm Zohaib Ahmed 👋
 
-**Software Engineer** who builds modern, AI-powered solutions that solve real problems efficiently. I take ideas from concept to production: scalable backends, clean and responsive web apps, and intelligent systems that bring computer vision and automation into everyday operations.
+**Software Engineer** who builds modern, AI-powered solutions that solve real problems efficiently. I take ideas from concept to production: scalable backends, clean and responsive web apps, and intelligent systems that automate everyday operations.
 
 I care about software that is **fast, reliable and secure**, and about measurable impact: fewer manual tasks, quicker decisions and smoother workflows for the people who use it.
 
@@ -16,8 +16,8 @@ I care about software that is **fast, reliable and secure**, and about measurabl
 - **Backend:** FastAPI · Flask · Node.js · SQLAlchemy · REST APIs · RBAC & auth
 - **Frontend:** React · Next.js · Vite · Tailwind CSS · shadcn/ui
 - **Data:** SQL Server · PostgreSQL (Supabase) · MongoDB
-- **Computer vision:** OpenCV · YOLOv8 · InsightFace (SCRFD / ArcFace)
-- **Networking & infra:** SSH automation (Paramiko) · SNMP · Nmap · Redfish · Gunicorn · Windows deployment
+- **AI / ML:** Python AI libraries · model integration · real-time inference
+- **DevOps & tools:** Git · Gunicorn · Uvicorn · WebSockets · production deployment
 - **Testing:** Pytest · Vitest
 
 ---
@@ -54,7 +54,7 @@ Production marketing site with dynamic service and career pages, Zod-validated l
 
 - **End-to-end ownership:** I design, build, test and deploy complete systems, from the database schema and REST API to the React UI and production rollout
 - **Production mindset:** role-based access control, audit logging, automated backups, health monitoring, and auto-recovery for long-running workers
-- **Real-time & AI systems:** live video pipelines, WebSockets, and on-device face recognition tuned to run well on CPU-only hardware
+- **Real-time & AI systems:** real-time data processing, WebSockets, and AI models integrated into products and tuned to run efficiently on modest hardware
 - **Clean, tested code:** strict TypeScript, typed Python APIs, and Pytest/Vitest suites
 - **Strong fundamentals:** regular DSA practice on NeetCode ([solutions](https://github.com/mrzohaibahmed/neetcode-submissions))
 
