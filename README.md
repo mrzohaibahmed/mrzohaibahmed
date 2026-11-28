@@ -1,6 +1,8 @@
 # Hi, I'm Zohaib Ahmed 👋
 
-**Full-stack software engineer** who builds production systems end to end: real-time network monitoring, computer-vision attendance and CCTV analytics, enterprise visitor management, and modern Next.js web apps.
+**Software Engineer** who builds modern, AI-powered solutions that solve real problems efficiently. I take ideas from concept to production: scalable backends, clean and responsive web apps, and intelligent systems that bring computer vision and automation into everyday operations.
+
+I care about software that is **fast, reliable and secure**, and about measurable impact: fewer manual tasks, quicker decisions and smoother workflows for the people who use it.
 
 🎯 **Open to Software Engineer roles** (full-stack / backend) · 🇵🇰 Pakistan · Open to remote
 
